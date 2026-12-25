@@ -54,6 +54,10 @@ This React project mimics the Windows 11 desktop experience with fully functiona
 ![mobile](livedemoimages/mobile.png)
 
 
+## Author
+
+Built by [Vraj Vyas](https://vrajvyasportfolio.vercel.app), full stack software developer. See more projects on the [portfolio](https://vrajvyasportfolio.vercel.app) or connect on [LinkedIn](https://www.linkedin.com/in/vraj-vyas-983249297).
+
 ## Contributing
 
 1. **Fork the Repository:** Click on "Fork" at the top right of this GitHub page.
